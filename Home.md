@@ -8,6 +8,9 @@
 # * **Communication channel**
 Communication channel: https://t.me/joinchat/BZ1mlhr9UCgqReNNH-BxRw
 
+# * **Calendar**
+https://calendar.google.com/calendar?cid=M2U5cHY3dm52amc5bnQ4YTQzbXVyYml0dnNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ
+
 # * **LINKS**
 Here you can find all available links to all project documentation:
 1. **Lean Canvas**: https://miro.com/app/board/o9J_kv_cxJk=/
