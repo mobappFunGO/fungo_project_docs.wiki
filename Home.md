@@ -5,6 +5,9 @@
 Юрий yurjet@gmail.com
 Филипп Pustovalov.fil@gmail.com
 
+# * **Participants**
+Communication channel: https://t.me/joinchat/BZ1mlhr9UCgqReNNH-BxRw
+
 # * **LINKS**
 Here you can find all available links to all project documentation:
 1. Lean Canvas: https://miro.com/app/board/o9J_kv_cxJk=/
