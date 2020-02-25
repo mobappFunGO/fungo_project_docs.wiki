@@ -1,9 +1,9 @@
 **Welcome to Wiki of FunGO mobile app project!**
 # * **Participants**
-Ирина irynakarpenko.1996@gmail.com
-Наталья rohachova@gmail.com
-Юрий yurjet@gmail.com
-Филипп Pustovalov.fil@gmail.com
+* Ирина irynakarpenko.1996@gmail.com
+* Наталья rohachova@gmail.com
+* Юрий yurjet@gmail.com
+* Филипп Pustovalov.fil@gmail.com
 
 # * **Communication channel**
 Communication channel: https://t.me/joinchat/BZ1mlhr9UCgqReNNH-BxRw
